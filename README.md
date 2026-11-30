@@ -1,6 +1,6 @@
 # Paper Review: Letting Models Manage Their Own Context — Where We Stand (NVIDIA, arXiv:2611.34147v1)
 
-> **A detailed, visual Principal-Architect breakdown of NVIDIA’s November 2026 study on model-driven context management in NOOA—covering tight-budget accuracy gains, wildly divergent model personalities, "Context Anxiety," and Suffix KV Cache Reuse in SGLang.**
+> **A detailed, visual practitioner’s guide and breakdown of NVIDIA’s November 2026 study on model-driven context management in NOOA—covering tight-budget accuracy gains, wildly divergent model personalities, "Context Anxiety," and Suffix KV Cache Reuse in SGLang.**
 
 This repository hosts the **Medium-ready illustrated paper review ([`index.html`](index.html))**, featuring **8 custom high-resolution editorial diagrams and quantitative charts** grounded directly in the empirical results of [arXiv:2611.34147v1](https://arxiv.org/html/2611.34147v1).
 
